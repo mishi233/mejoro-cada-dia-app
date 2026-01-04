@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Modern Crown Icon - iOS Style -->
+    <!-- Base gradient circle background -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M54,54m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0"/>
+    
+    <!-- Subtle inner glow -->
+    <path
+        android:fillColor="#9F67FF"
+        android:fillAlpha="0.3"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"/>
+    
+    <!-- Crown body - modern minimalist design -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,62L34,52L40,58L47,48L54,58L61,48L68,58L74,52L74,62C74,64.2 72.2,66 70,66L38,66C35.8,66 34,64.2 34,62Z"/>
+    
+    <!-- Crown points - three elegant peaks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,58L34,52L34,50L42,56Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,58L47,48L47,45L54,54L61,45L61,48Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,58L74,52L74,50L66,56Z"/>
+    
+    <!-- Crown jewels - three small circles -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M47,45m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,42m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M61,45m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"/>
+    
+    <!-- Crown band detail -->
+    <path
+        android:fillColor="#E6E0FF"
+        android:fillAlpha="0.4"
+        android:pathData="M38,62L70,62C72.2,62 74,63.8 74,66L74,67L34,67L34,66C34,63.8 35.8,62 38,62Z"/>
+</vector>

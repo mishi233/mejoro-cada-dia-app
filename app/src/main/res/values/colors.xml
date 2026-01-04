@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ====================== -->
+    <!-- MEJORO CADA DÍA COLORS -->
+    <!-- Tema claro moderno     -->
+    <!-- ====================== -->
+    
+    <!-- Primary Colors -->
+    <color name="primary">#7C3AED</color>
+    <color name="primary_light">#9F67FF</color>
+    <color name="primary_dark">#5B21B6</color>
+    <color name="primary_container">#EDE9FE</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#2563EB</color>
+    <color name="secondary_container">#DBEAFE</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#22C55E</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Border Colors -->
+    <color name="border">#E2E8F0</color>
+    <color name="divider">#F1F5F9</color>
+    
+    <!-- Priority Colors -->
+    <color name="priority_low">#3B82F6</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_high">#EF4444</color>
+    
+    <!-- Navigation Colors -->
+    <color name="nav_active">#7C3AED</color>
+    <color name="nav_inactive">#94A3B8</color>
+    
+    <!-- Heatmap Intensities -->
+    <color name="heatmap_0">#F1F5F9</color>
+    <color name="heatmap_25">#DCFCE7</color>
+    <color name="heatmap_50">#BBF7D0</color>
+    <color name="heatmap_75">#86EFAC</color>
+    <color name="heatmap_100">#22C55E</color>
+    
+    <!-- ====================== -->
+    <!-- WIDGET SPECIFIC COLORS -->
+    <!-- ====================== -->
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_surface">#F8FAFC</color>
+    <color name="widget_text_primary">#0F172A</color>
+    <color name="widget_text_secondary">#64748B</color>
+    <color name="widget_accent">#7C3AED</color>
+    <color name="widget_success">#22C55E</color>
+    <color name="widget_error">#EF4444</color>
+    <color name="widget_border">#E2E8F0</color>
+    
+    <!-- Legacy names for compatibility -->
+    <color name="card">#FFFFFF</color>
+    <color name="accent">#7C3AED</color>
+    <color name="widget_card">#FFFFFF</color>
+    <color name="widget_text">#0F172A</color>
+</resources>

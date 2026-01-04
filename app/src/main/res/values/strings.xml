@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mejoro Cada Día</string>
+    <string name="widget_name">Metas Diarias</string>
+    <string name="widget_description">Widget para ver y marcar tus metas diarias</string>
+    
+    <!-- General -->
+    <string name="loading">Cargando…</string>
+    <string name="error_generic">Ha ocurrido un error</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="edit">Editar</string>
+    <string name="close">Cerrar</string>
+    
+    <!-- Goals -->
+    <string name="daily_goals">Metas Diarias</string>
+    <string name="annual_goals">Metas Anuales</string>
+    <string name="new_goal">Nueva Meta</string>
+    <string name="edit_goal">Editar Meta</string>
+    <string name="goal_title">Título</string>
+    <string name="goal_description">Descripción (opcional)</string>
+    <string name="goal_priority">Prioridad</string>
+    <string name="goal_end_date">Fecha de fin</string>
+    <string name="goal_target_date">Fecha objetivo</string>
+    <string name="no_goals">No hay metas configuradas</string>
+    <string name="goal_fulfilled">Cumplida</string>
+    <string name="goal_not_fulfilled">Incumplida</string>
+    
+    <!-- Priority -->
+    <string name="priority_low">Baja</string>
+    <string name="priority_medium">Media</string>
+    <string name="priority_high">Alta</string>
+    
+    <!-- Annual Goal States -->
+    <string name="state_pending">Pendiente</string>
+    <string name="state_completed">Completada</string>
+    <string name="state_abandoned">Abandonada</string>
+    
+    <!-- Confirmation -->
+    <string name="confirmation_title">Confirma tus Metas</string>
+    <string name="confirmation_subtitle">Revisa y confirma tus compromisos para este período</string>
+    <string name="confirmation_warning">Una vez confirmadas, estas metas quedarán registradas de forma inmutable</string>
+    <string name="confirm_all">Confirmar Todas</string>
+    <string name="goals_confirmed">Metas confirmadas correctamente</string>
+    
+    <!-- Statistics -->
+    <string name="statistics">Estadísticas</string>
+    <string name="year_summary">Resumen del Año</string>
+    <string name="annual_fulfillment">Cumplimiento Anual</string>
+    <string name="current_streak">Racha Actual</string>
+    <string name="best_streak">Mejor Racha</string>
+    <string name="days">días</string>
+    <string name="most_failed">Metas Más Incumplidas</string>
+    <string name="monthly_comparison">Comparación Mensual</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_pdf">Exportar PDF</string>
+    <string name="export_success">Archivo exportado correctamente</string>
+    <string name="export_error">Error al exportar el archivo</string>
+    
+    <!-- Widget -->
+    <string name="widget_no_goals">Sin metas activas</string>
+    <string name="widget_tap_to_fail">Toca para marcar incumplida</string>
+    <string name="goal_marked_failed">Meta marcada como incumplida</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_goals">Metas</string>
+    <string name="nav_stats">Estadísticas</string>
+    <string name="nav_settings">Ajustes</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_welcome">Bienvenido a Mejoro Cada Día</string>
+    <string name="onboarding_philosophy">Las metas se cumplen por defecto. Solo registras cuando fallas.</string>
+    <string name="onboarding_start">Comenzar</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Recordatorios diarios</string>
+    <string name="notification_channel_description">Notificaciones de recordatorio para registrar tu progreso diario</string>
+    <string name="notification_title">Mejoro Cada Día</string>
+    <string name="notification_permission_rationale">Activa las notificaciones para recibir recordatorios diarios y mantener tu motivación</string>
+</resources>
+

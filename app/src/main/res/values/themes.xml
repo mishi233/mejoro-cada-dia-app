@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal de Mejoro Cada Día -->
+    <!-- Tema claro moderno y minimalista -->
+    <style name="Theme.MejoroCadaDia" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Colores del sistema -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowBackground">@color/background</item>
+        
+        <!-- Íconos oscuros en barras de sistema (tema claro) -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        
+        <!-- Colores de acento -->
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorAccent">@color/primary</item>
+    </style>
+</resources>
